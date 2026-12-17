@@ -1,2 +1,3 @@
 # Master-GOD
-These is my first git repository 
+This is my first git repository 
+Author - MONU 
